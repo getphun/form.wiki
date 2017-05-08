@@ -1,6 +1,6 @@
 Adalah service yang bertugas menyediakan layanan validasi form dan generasi form field html. Modul ini membutuhkan konfigurasi dengan nama `form` yang menyimpan informasi semua form aplikasi dan daftar field form beserta rules validator nya. Konfigurasi tersebut bisa disimpan di konfigurasi aplikasi atau di konfigurasi module.
 
-1. [Konfigurasi] [.](Konfigurasi])
+1. [Konfigurasi](Konfigurasi])
 1. [Generasi Field HTML] [.](Generasi-Field-HTML)
 1. [Rules] [.](Rules)
 1. [Service Methods](Service-Methods)
