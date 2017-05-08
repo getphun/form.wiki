@@ -2,7 +2,7 @@ Adalah service yang bertugas menyediakan layanan validasi form dan generasi form
 
 1. [Konfigurasi](Konfigurasi)
 1. [Generasi Field HTML](Generasi-Field-HTML)
-1. [Rules] [.](Rules)
+1. [Rules](Rules)
    1. [Custom Rules](Custom-Rules)
 1. [Service Methods](Service-Methods)
 
