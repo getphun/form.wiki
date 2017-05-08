@@ -59,7 +59,7 @@ Ketika fungsi `validate` menghasilkan `false`, maka form tersebut memiliki error
 
 Pada view, kita bisa memanggil perintah `$this->form->field('name')` untuk menggenerasi form field `name`.
 
-```php
+```phtml
 <form method="POST">
     <div>
         <?= $this->form->field('name'); ?>
