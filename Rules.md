@@ -1,5 +1,16 @@
 Modul ini datang dengan beberapa validator yang siap digunakan. Beberap form validation terbuild-in adalah:
 
+1. [alnumdash](#alnumdash)
+1. [callback](#callback)
+1. [date](#date)
+1. [email](#email)
+1. [length](#length)
+1. [numeric](#numeric)
+1. [regex](#regex)
+1. [required](#required)
+1. [unique](#unique)
+1. [url](#url)
+
 ## alnumdash
 
 Validator yang memastikan data yang user submit hanya berisi karakter `a-z, A-Z, 0-9, -`. Validator ini hanya menerima nilai `true`.
