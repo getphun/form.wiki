@@ -1,4 +1,4 @@
-Adalah service yang bertugas menyediakan layanan validasi form dan generasi form field html. Modul ini membutuhkan konfigurasi dengan nama `form` yang menyimpan informasi semua form aplikasi dan daftar field form beserta rules validator nya. Konfigurasi tersebut bisa disimpan di konfigurasi aplikasi atau di konfigurasi module.
+Adalah service yang bertugas menyediakan layanan validasi form, filter field, dan generasi form field html. Modul ini membutuhkan konfigurasi dengan nama `form` yang menyimpan informasi semua form aplikasi dan daftar field form beserta rules validator, juga filter fieldnya. Konfigurasi tersebut bisa disimpan di konfigurasi aplikasi atau di konfigurasi module.
 
 1. [Konfigurasi](Konfigurasi)
 1. [Generasi Field HTML](Generasi-Field-HTML)
@@ -24,6 +24,9 @@ return [
                         'min'       => 5,
                         'max'       => 25
                     ]
+                ],
+                'filters' => [
+                    'lowercase' => true
                 ]
             ],
 
@@ -40,7 +43,7 @@ return [
 ];
 ```
 
-Pada contoh di atas, kita mendefinisikan satu form dengan nama `user-login`, form tersebut memiliki dua field yaitu `name` dan `password`. Field `name` miliki label `Username` dengan rule `required` untuk menentukan kalao kolom ini wajib terisi, dan `length` yang menentukan panjang maksimal, minimal kolom ini. Sementara field `password` hanya memiliki satu rule yaitu `required`.
+Pada contoh di atas, kita mendefinisikan satu form dengan nama `user-login`, form tersebut memiliki dua field yaitu `name` dan `password`. Field `name` miliki label `Username` dengan rule `required` untuk menentukan kalau kolom ini wajib terisi, dan `length` yang menentukan panjang maksimal, minimal kolom ini. Kita juga menambahkan filter `lowercase` yang akan mengubah nilai field ini menjadi lowercase. Sementara field `password` hanya memiliki satu rule yaitu `required`.
 
 Begitu form didefinisikan di konfigurasi aplikasi, form tersebut kemudian bisa digunakan di kontroler dengan memanggil service `form`.
 
