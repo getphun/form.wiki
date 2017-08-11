@@ -1,6 +1,6 @@
-Jika rules yang disediakan oleh modul ini tidak mencukupi, maka Anda bisa membuatkan form validation sendiri dan menambahkanya ke konfigurasi agar service form mengenali adanya custom validation dan tahu bagaimana cara menggunakannya.
+Jika rules yang disediakan oleh modul ini tidak mencukupi, Anda bisa membuatkan form validation sendiri dan menambahkanya ke konfigurasi agar service form mengenali adanya custom validation dan tahu bagaimana cara menggunakannya.
 
-Semua konfigurasi form validation akan ditambahkan ke konfigurasi dengan nama `form_validation`.
+Semua konfigurasi form validation ditambahkan ke konfigurasi dengan nama `form_validation->validator`.
 
 Sebagai contoh, saya membutuhkan form validation yang menentukan jika data yang user input adalah salah satu dari data yang diperbolehkan.
 
@@ -13,12 +13,14 @@ Tambahkan informasi form validation ini ke file config.php, bisa konfigurasi apl
 
 return [
     'form_validation' => [
-        'inlist' => [
-            'message' => 'Field :field is not in acceptable list',
-            'options' => [],
-            'handler' => [
-                'class' => 'Core\\Validation\\Inlist',
-                'action'=> 'test'
+        'validator' => [
+            'inlist' => [
+                'message' => 'Field :field is not in acceptable list',
+                'options' => [],
+                'handler' => [
+                    'class' => 'Core\\Validation\\Inlist',
+                    'action'=> 'test'
+                ]
             ]
         ]
     ]
