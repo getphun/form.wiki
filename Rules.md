@@ -136,7 +136,8 @@ Memastikan bahwa data yang user submit belum terdaftar di tabel atau jika sudah 
         'field' => 'name',
         'self'  => [
             'service' => 'user',
-            'field'   => 'id'
+            'field'   => 'id',
+            'comparer'=> 'id'
         ]
     ]
 ]
@@ -157,7 +158,7 @@ Ada tiga bentuk untuk mendefinisikan rule ini.
 
 Cara pertama memastikan data yang user submit tidak terdaftar di tabel `user` kolom `name`.
 
-Cara kedua memastikan data yang user submit tidak terdaftar di table `user` kolom `name` kecuali nilai `id` baris yang ada di tabel tersebut sama dengan nilai service `$this->user->id`. Cara ini cocok untuk memastikan user yang sedang login masih bisa mengupdate data account nya.
+Cara kedua memastikan data yang user submit tidak terdaftar di table `user` kolom `name` kecuali nilai properti sesuai dengan `id(->$comparer)` baris yang ada di tabel tersebut sama dengan nilai service `$this->user->id(->$service->$field)`. Cara ini cocok untuk memastikan user yang sedang login masih bisa mengupdate data account nya.
 
 Cara ketika memastikan data yang user submit tidak terdaftar di tabel `user` kolom `name` kecuali nilai `id` baris yang ada di tabel tersebut sama dengan nilai `$this->param->id`.
 
